@@ -9,8 +9,8 @@
 @use "variables" as v;
 @use "sass:color";
 
-$accent-color: #1f6feb; // accent color (light mode)
-$accent-color-dark: #58a6ff; // placeholder accent (dark mode)
+$accent-color: #1F4A3D; // vert forêt du corbeau averti (mode clair)
+$accent-color-dark: #8ED07F; // vert feuille du corbeau averti (mode sombre)
 
 :root {
   color-scheme: light;

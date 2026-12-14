@@ -14,18 +14,18 @@ nav_order: 3.5
     display: inline-block;
     margin-top: 0.5rem;
     padding: 0.65rem 1.4rem;
-    background: #3d5c46;
+    background: #1F4A3D;
     color: #f6f2ea !important;
     font-weight: 600;
     text-decoration: none !important;
     border-radius: 0.3rem;
-    border: 1px solid #3d5c46;
+    border: 1px solid #1F4A3D;
     transition: background 0.15s ease, border-color 0.15s ease;
   }
   .book-buy-btn:hover,
   .book-buy-btn:focus {
-    background: #2d4636;
-    border-color: #2d4636;
+    background: #13203B;
+    border-color: #13203B;
     color: #f6f2ea !important;
   }
   .book-cover {

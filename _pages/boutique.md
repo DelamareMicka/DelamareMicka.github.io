@@ -4,7 +4,7 @@ title: Boutique — le corbeau averti
 title_en: Shop — the wary crow
 permalink: /boutique/
 description: >
-  <span class="lang-fr-i">Les objets du corbeau averti, mascotte de mes recherches sur la complaisance pédagogique : t-shirt, mug et porte-clé.</span><span class="lang-en-i">Merchandise featuring the wary crow, mascot of my research on pedagogical sycophancy: t-shirt, mug and keyring.</span>
+  <span class="lang-fr-i">Les objets du corbeau averti, mascotte de mes recherches sur la complaisance pédagogique : t-shirt, mugs et porte-clé.</span><span class="lang-en-i">Merchandise featuring the wary crow, mascot of my research on pedagogical sycophancy: t-shirt, mugs and keyring.</span>
 nav: true
 nav_order: 7
 
@@ -22,6 +22,9 @@ shop:
   mug:
     url: "https://lecorbeauaverti.myspreadshop.fr/mug+le+corbeau+averti+mefiant-A32b2b88c65913439?sellable=rr6q26ek3wop-268&appearance=544"
     prix: "17,49 €"
+  mug_tour:
+    url: "https://lecorbeauaverti.myspreadshop.fr/httpsdelamaremickagithubioboutique-A32b2c4f7eb63c0a5?sellable=rr6uwfuxw339-1052&appearance=1"
+    prix: "17,99 €"
   porte_cle:
     url: "https://lecorbeauaverti.myspreadshop.fr/corbeau-averti-fier-sticker-A32b2b9398ed29215?sellable=rr6qbo2cokk5-5246&appearance=924"
     prix: "12,99 €"
@@ -48,6 +51,16 @@ products:
       name: Mug
       text: "The suspicious crow, eyelids half-closed: flattery no longer works."
       alt: ["The suspicious wary crow printed on the mug: eyelids half-closed and a sideways look, the sprout still in its beak."]
+  - key: mug_tour
+    images: [mug-tour-200x85mm]
+    fr:
+      name: Mug « Flatte toujours »
+      text: "Mug panoramique : d'un côté le méfiant et « Flatte toujours. », de l'autre le fier et la morale."
+      alt: ["Visuel imprimé tout autour du mug : d'un côté le corbeau méfiant, paupières mi-closes, avec « Flatte toujours. », de l'autre le corbeau fier avec la morale de La Fontaine."]
+    en:
+      name: "« Flatte toujours » mug"
+      text: "Panoramic mug: on one side the suspicious crow and « Flatte toujours. » (Keep flattering.), on the other the proud crow and the moral."
+      alt: ["Wrap-around mug print: on one side the suspicious crow, eyelids half-closed, with « Flatte toujours. », on the other the proud crow with La Fontaine's moral."]
   - key: porte_cle
     images: [corbeau-averti-fier-sticker]
     fr:
