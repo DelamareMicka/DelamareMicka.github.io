@@ -181,7 +181,7 @@ _styles: >
   <h1 class="sh-display"><span class="lang-fr-i">La flatterie ne prend plus.</span><span class="lang-en-i">Flattery no longer works.</span></h1>
   <p class="sh-lead"><span class="lang-fr-i">Le corbeau de La Fontaine a perdu son fromage en écoutant le renard. Le nôtre a retenu la leçon.</span><span class="lang-en-i">La Fontaine's crow lost its cheese by listening to the fox. Ours has learned the lesson.</span></p>
   <div class="sh-ctas">
-    <a class="sh-btn" href="{{ page.shop.url }}" target="_blank" rel="noopener"><span class="lang-fr-i">Voir la boutique</span><span class="lang-en-i">Visit the shop</span></a>
+    <a class="sh-btn" href="{{ '/boutique/catalogue/' | relative_url }}"><span class="lang-fr-i">Voir la boutique</span><span class="lang-en-i">Visit the shop</span></a>
     <a class="sh-link" href="#produits"><span class="lang-fr-i">Découvrir les objets</span><span class="lang-en-i">Explore the items</span></a>
   </div>
   <div class="sh-hero-visual">
@@ -296,7 +296,7 @@ _styles: >
 <section class="sh-final sh-center">
   <h2 class="sh-headline"><span class="lang-fr-i">Gardez ce qui compte.</span><span class="lang-en-i">Keep what matters.</span></h2>
   <div class="sh-ctas">
-    <a class="sh-btn" href="{{ page.shop.url }}" target="_blank" rel="noopener"><span class="lang-fr-i">Voir toute la boutique</span><span class="lang-en-i">Visit the full shop</span></a>
+    <a class="sh-btn" href="{{ '/boutique/catalogue/' | relative_url }}"><span class="lang-fr-i">Voir toute la boutique</span><span class="lang-en-i">Visit the full shop</span></a>
   </div>
 </section>
 
