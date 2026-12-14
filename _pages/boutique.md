@@ -4,7 +4,7 @@ title: Boutique — le corbeau averti
 title_en: Shop — the wary crow
 permalink: /boutique/
 description: >
-  <span class="lang-fr-i">Les objets du corbeau averti, mascotte de mes recherches sur la complaisance pédagogique : t-shirt, mug, stickers, badge, tote bag et carnet.</span><span class="lang-en-i">Merchandise featuring the wary crow, mascot of my research on pedagogical sycophancy: t-shirt, mug, stickers, badge, tote bag and notebook.</span>
+  <span class="lang-fr-i">Les objets du corbeau averti, mascotte de mes recherches sur la complaisance pédagogique : t-shirt, mug et porte-clé.</span><span class="lang-en-i">Merchandise featuring the wary crow, mascot of my research on pedagogical sycophancy: t-shirt, mug and keyring.</span>
 nav: true
 nav_order: 7
 
@@ -12,27 +12,19 @@ nav_order: 7
 # ESPACES RÉSERVÉS À REMPLIR — tout est ici, rien à modifier plus bas.
 # Remplacer chaque valeur entre guillemets, par exemple :
 #   url: "https://monshop.myspreadshop.fr/"     prix: "19,90 €"
+# Pour ajouter un produit : une entrée ici + une entrée dans products.
 # ============================================================================
 shop:
-  url: "{{SHOP_URL}}"
+  url: "https://lecorbeauaverti.myspreadshop.fr/"
   tshirt:
-    url: "{{URL_TSHIRT}}"
-    prix: "{{PRIX_TSHIRT}}"
+    url: "https://lecorbeauaverti.myspreadshop.fr/le+corbeau+averti+tout+flatteur+vit+aux+depens+d-A32b2b68d4fb6d86f?sellable=rr6pa5zp9obz-635&appearance=995"
+    prix: "26,99 €"
   mug:
-    url: "{{URL_MUG}}"
-    prix: "{{PRIX_MUG}}"
-  stickers:
-    url: "{{URL_STICKERS}}"
-    prix: "{{PRIX_STICKERS}}"
-  badge:
-    url: "{{URL_BADGE}}"
-    prix: "{{PRIX_BADGE}}"
-  tote:
-    url: "{{URL_TOTE}}"
-    prix: "{{PRIX_TOTE}}"
-  carnet:
-    url: "{{URL_CARNET}}"
-    prix: "{{PRIX_CARNET}}"
+    url: "https://lecorbeauaverti.myspreadshop.fr/mug+le+corbeau+averti+mefiant-A32b2b88c65913439?sellable=rr6q26ek3wop-268&appearance=544"
+    prix: "17,49 €"
+  porte_cle:
+    url: "https://lecorbeauaverti.myspreadshop.fr/corbeau-averti-fier-sticker-A32b2b9398ed29215?sellable=rr6qbo2cokk5-5246&appearance=924"
+    prix: "12,99 €"
 
 # Produits (textes FR/EN et visuels de assets/merch/web/, sans extension).
 products:
@@ -40,68 +32,32 @@ products:
     images: [tshirt-poitrine-250x275mm]
     fr:
       name: T-shirt
-      text: Le corbeau fier sur la poitrine, avec la morale de La Fontaine.
+      text: Le corbeau fier sur la poitrine, avec la morale de La Fontaine. Coton bio.
       alt: ["Motif poitrine du t-shirt : le corbeau averti, fier, une pousse dans le bec, au-dessus de la morale « Tout flatteur vit aux dépens de celui qui l'écoute »."]
     en:
       name: T-shirt
-      text: The proud crow on the chest, with La Fontaine's moral.
+      text: The proud crow on the chest, with La Fontaine's moral. Organic cotton.
       alt: ["T-shirt chest print: the proud wary crow, a sprout in its beak, above La Fontaine's moral « Tout flatteur vit aux dépens de celui qui l'écoute »."]
   - key: mug
-    images: [mug-tour-200x85mm]
-    fr:
-      name: Mug
-      text: D'un côté le méfiant et « Flatte toujours. », de l'autre le fier et la morale.
-      alt: ["Visuel imprimé tout autour du mug : d'un côté le corbeau méfiant, paupières mi-closes, avec « Flatte toujours. », de l'autre le corbeau fier avec la morale de La Fontaine."]
-    en:
-      name: Mug
-      text: "On one side the wary crow and « Flatte toujours. » (Keep flattering.), on the other the proud crow and the moral."
-      alt: ["Wrap-around mug print: on one side the suspicious crow, eyelids half-closed, with « Flatte toujours. », on the other the proud crow with La Fontaine's moral."]
-  - key: stickers
-    images: [corbeau-averti-fier-sticker, corbeau-averti-mefiant-sticker, corbeau-averti-comble-sticker]
-    fr:
-      name: Pack de 3 stickers
-      text: Le fier, le méfiant et le comblé, découpés à la forme.
-      alt:
-        - "Sticker du corbeau averti fier, une pousse dans le bec, avec un contour blanc."
-        - "Sticker du corbeau averti méfiant, paupières mi-closes, avec un contour blanc."
-        - "Sticker du corbeau averti comblé, yeux fermés de contentement, avec un contour blanc."
-    en:
-      name: Pack of 3 stickers
-      text: The proud, the suspicious and the content crow, die-cut.
-      alt:
-        - "Sticker of the proud wary crow, a sprout in its beak, with a white outline."
-        - "Sticker of the suspicious wary crow, eyelids half-closed, with a white outline."
-        - "Sticker of the content wary crow, eyes closed with satisfaction, with a white outline."
-  - key: badge
-    images: [badge-70x70mm-fond-perdu]
-    fr:
-      name: Badge
-      text: Le corbeau comblé sur fond vert, pour le sac de colloque.
-      alt: ["Visuel du badge : le corbeau averti comblé, yeux fermés, une pousse dans le bec, sur fond vert feuille."]
-    en:
-      name: Badge
-      text: The content crow on a green background, for your conference bag.
-      alt: ["Badge design: the content wary crow, eyes closed, a sprout in its beak, on a leaf-green background."]
-  - key: tote
-    images: [corbeau-averti-fier]
-    fr:
-      name: Tote bag
-      text: Le corbeau fier, pour porter ses livres et ce qu'on en retient.
-      alt: ["Le corbeau averti fier : un petit corbeau vert forêt aux grands yeux, une pousse de deux feuilles dans le bec."]
-    en:
-      name: Tote bag
-      text: The proud crow, to carry your books and what you keep from them.
-      alt: ["The proud wary crow: a small forest-green crow with big eyes, a two-leaf sprout in its beak."]
-  - key: carnet
     images: [corbeau-averti-mefiant]
     fr:
-      name: Carnet
-      text: Le corbeau méfiant en couverture, pour noter ce qu'on apprend vraiment.
-      alt: ["Le corbeau averti méfiant : paupières mi-closes et regard en coin, la pousse toujours dans le bec."]
+      name: Mug
+      text: "Le corbeau méfiant, paupières mi-closes : la flatterie ne prend plus."
+      alt: ["Le corbeau averti méfiant imprimé sur le mug : paupières mi-closes et regard en coin, la pousse toujours dans le bec."]
     en:
-      name: Notebook
-      text: The suspicious crow on the cover, to write down what you actually learn.
-      alt: ["The suspicious wary crow: eyelids half-closed and a sideways look, the sprout still in its beak."]
+      name: Mug
+      text: "The suspicious crow, eyelids half-closed: flattery no longer works."
+      alt: ["The suspicious wary crow printed on the mug: eyelids half-closed and a sideways look, the sprout still in its beak."]
+  - key: porte_cle
+    images: [corbeau-averti-fier-sticker]
+    fr:
+      name: Porte-clé
+      text: Le corbeau fier et sa pousse sur un porte-clé rond en similicuir.
+      alt: ["Le corbeau averti fier, version porte-clé : grands yeux ouverts, une pousse dans le bec, avec un contour blanc."]
+    en:
+      name: Keyring
+      text: The proud crow and its sprout on a round faux-leather keyring.
+      alt: ["The proud wary crow, keyring version: big open eyes, a sprout in its beak, with a white outline."]
 
 _styles: >
   .shop-hero { align-items: center; margin-bottom: 1.5rem; }
