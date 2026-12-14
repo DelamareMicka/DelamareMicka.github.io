@@ -4,7 +4,7 @@ title: Boutique — le corbeau averti
 title_en: Shop — the wary crow
 permalink: /boutique/
 description: >
-  <span class="lang-fr-i">Les objets du corbeau averti, mascotte de mes recherches sur la complaisance pédagogique : t-shirt, mugs et porte-clé.</span><span class="lang-en-i">Merchandise featuring the wary crow, mascot of my research on pedagogical sycophancy: t-shirt, mugs and keyring.</span>
+  <span class="lang-fr-i">Les objets du corbeau averti, mascotte de mes recherches sur la complaisance pédagogique : t-shirt, mugs, tote bag et porte-clé.</span><span class="lang-en-i">Merchandise featuring the wary crow, mascot of my research on pedagogical sycophancy: t-shirt, mugs, tote bag and keyring.</span>
 nav: true
 nav_order: 7
 
@@ -25,6 +25,9 @@ shop:
   mug_tour:
     url: "https://lecorbeauaverti.myspreadshop.fr/httpsdelamaremickagithubioboutique-A32b2c4f7eb63c0a5?sellable=rr6uwfuxw339-1052&appearance=1"
     prix: "17,99 €"
+  tote:
+    url: "https://lecorbeauaverti.myspreadshop.fr/tote+bag+le+corbeau+averti+comble-A32b30e58ed30e912?sellable=rr7ni070ql1u-4133&appearance=718"
+    prix: "21,99 €"
   porte_cle:
     url: "https://lecorbeauaverti.myspreadshop.fr/corbeau-averti-fier-sticker-A32b2b9398ed29215?sellable=rr6qbo2cokk5-5246&appearance=924"
     prix: "12,99 €"
@@ -61,6 +64,16 @@ products:
       name: "« Flatte toujours » mug"
       text: "Panoramic mug: on one side the suspicious crow and « Flatte toujours. » (Keep flattering.), on the other the proud crow and the moral."
       alt: ["Wrap-around mug print: on one side the suspicious crow, eyelids half-closed, with « Flatte toujours. », on the other the proud crow with La Fontaine's moral."]
+  - key: tote
+    images: [corbeau-averti-comble]
+    fr:
+      name: Tote bag
+      text: Le corbeau comblé, pour porter ses livres et ce qu'on en retient.
+      alt: ["Le corbeau averti comblé : un petit corbeau vert forêt, yeux fermés de contentement, une pousse dans le bec."]
+    en:
+      name: Tote bag
+      text: The content crow, to carry your books and what you keep from them.
+      alt: ["The content wary crow: a small forest-green crow, eyes closed with satisfaction, a sprout in its beak."]
   - key: porte_cle
     images: [corbeau-averti-fier-sticker]
     fr:
