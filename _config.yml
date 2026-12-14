@@ -20,7 +20,7 @@ footer_text: >
   <span class="lang-fr-i">Propulsé par <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> avec le thème <a href="https://github.com/alshedivat/al-folio">al-folio</a>. Hébergé par <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.</span><span class="lang-en-i">Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with the <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.</span>
 keywords: AIED, IA en éducation, alignement pédagogique, LLM, cognitive network science, CESI LINEACT, AI in education, pedagogical alignment, large language models
 lang: fr # site en français par défaut ; voir MIGRATION.md pour la convention bilingue (pages -en.md)
-icon: 🎓 # placeholder — remplacer par une image (ex. assets/img/favicon.png) ou un autre emoji
+icon: corbeau-favicon.png # assets/img/corbeau-favicon.png, le corbeau averti
 
 url: https://delamaremicka.github.io # the base hostname & protocol for your site
 baseurl: "" # root of a <username>.github.io site

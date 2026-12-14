@@ -1,10 +1,10 @@
 /*******************************************************************************
  * Themes
- * Local override of al_folio_core's _sass/_themes.scss — only the accent color
- * lines were changed from upstream (v.$purple-color / v.$cyan-color) to a
- * custom placeholder accent. Replace $accent-color / $accent-color-dark below
- * to change the site's accent color; everything else stays in sync with the
- * gem defaults it was copied from.
+ * Local override of al_folio_core's _sass/_themes.scss. Changed from upstream:
+ * accent colors, background / card / divider colors, a --global-heading-color
+ * variable and the two rule blocks at the end of the file (headings, navbar
+ * logo), all for the « corbeau averti » identity. Everything else stays in
+ * sync with the gem defaults it was copied from.
  ******************************************************************************/
 @use "variables" as v;
 @use "sass:color";
@@ -12,9 +12,16 @@
 $accent-color: #1F4A3D; // vert forêt du corbeau averti (mode clair)
 $accent-color-dark: #8ED07F; // vert feuille du corbeau averti (mode sombre)
 
+// Identité « corbeau averti » : fond crème, titres marine, mode sombre marine.
+$corbeau-cream: #F4F2EC; // fond clair (planche de la mascotte)
+$corbeau-cream-card: #FBFAF6; // cartes, un ton plus clair que le fond
+$corbeau-navy: #13203B; // titres (mode clair) et fond (mode sombre)
+$corbeau-navy-card: #1B2B4D; // cartes en mode sombre
+
 :root {
   color-scheme: light;
-  --global-bg-color: #{v.$white-color};
+  --global-bg-color: #{$corbeau-cream};
+  --global-heading-color: #{$corbeau-navy};
   --global-code-bg-color: #{v.$code-bg-color-light};
   --global-text-color: #{v.$black-color};
   --global-text-color-light: #{v.$grey-color};
@@ -26,7 +33,7 @@ $accent-color-dark: #8ED07F; // vert feuille du corbeau averti (mode sombre)
   --global-footer-link-color: #{v.$white-color};
   --global-distill-app-color: #{v.$grey-color};
   --global-divider-color: rgba(0, 0, 0, 0.1);
-  --global-card-bg-color: #{v.$white-color};
+  --global-card-bg-color: #{$corbeau-cream-card};
   --global-highlight-color: #{v.$red-color-dark};
   --global-back-to-top-bg-color: rgba(
     #{color.channel(v.$black-color, "red", v.$space: rgb)},
@@ -84,7 +91,8 @@ $accent-color-dark: #8ED07F; // vert feuille du corbeau averti (mode sombre)
 
 html[data-theme="dark"] {
   color-scheme: dark;
-  --global-bg-color: #{v.$grey-color-dark};
+  --global-bg-color: #{$corbeau-navy};
+  --global-heading-color: #{v.$grey-color-light};
   --global-code-bg-color: #{v.$code-bg-color-dark};
   --global-text-color: #{v.$grey-color-light};
   --global-text-color-light: #{v.$grey-color};
@@ -95,8 +103,8 @@ html[data-theme="dark"] {
   --global-footer-text-color: #{v.$grey-color-dark};
   --global-footer-link-color: #{v.$black-color};
   --global-distill-app-color: #{v.$grey-color-light};
-  --global-divider-color: #424246;
-  --global-card-bg-color: #{v.$grey-900};
+  --global-divider-color: #2C3D62;
+  --global-card-bg-color: #{$corbeau-navy-card};
   --global-back-to-top-bg-color: rgba(
     #{color.channel(v.$white-color, "red", v.$space: rgb)},
     #{color.channel(v.$white-color, "green", v.$space: rgb)},
@@ -213,4 +221,23 @@ html[data-theme-setting="light"] {
 
 #light-toggle:hover .fa-half-sun-moon::after {
   color: var(--global-theme-color);
+}
+
+// Titres en marine (mode clair) ; en mode sombre ils reprennent le texte clair.
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.post-title {
+  color: var(--global-heading-color);
+}
+
+// Petit corbeau à côté du nom dans la barre de navigation.
+.navbar-brand .navbar-logo {
+  height: 1.6em;
+  width: auto;
+  margin-right: 0.4rem;
+  vertical-align: -0.35em;
 }
