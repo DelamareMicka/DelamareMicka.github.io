@@ -78,7 +78,7 @@
   <meta property="og:locale" content="{{ site.lang }}">
 
   <!-- Twitter card -->
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="{% if page.og_image or site.og_image %}summary_large_image{% else %}summary{% endif %}">
   <meta name="twitter:title" content="{% if page.title %}{{ page.title | replace: '<span', ' <span' | strip_html | strip }}{% else %}{{ title }}{% endif %}">
   <meta name="twitter:description" content="{% if page.description %}{{ page.description | replace: '<span', ' <span' | strip_html | strip }}{% else %}{{ site.description | strip_html }}{% endif %}">
   {% if page.og_image or site.og_image %}

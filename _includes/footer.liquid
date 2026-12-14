@@ -1,0 +1,81 @@
+{% comment %}
+  Local override of al_folio_core 1.0.11 _includes/footer.liquid.
+  Adds the « corbeau averti » footer (brand, site links, researcher IDs,
+  contact) above the original copyright line. Newsletter and fixed-footer
+  logic are kept as in the theme.
+{% endcomment %}
+{% capture footer_contents %}
+  &copy; Copyright {{ site.time | date: '%Y' }}
+  {{ site.first_name }}
+  {{ site.middle_name }}
+  {{ site.last_name }}. {{ site.footer_text }}
+  {% if site.impressum_path %}
+    <a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Impressum</a>.
+  {% endif %}
+  {% if site.last_updated %}
+    Last updated: {{ 'now' | date: '%B %d, %Y' }}.
+  {% endif %}
+{% endcapture %}
+
+{% if site.footer_fixed %}
+  <footer class="fixed-bottom" role="contentinfo">
+    <div class="container mt-0">
+      {{ footer_contents }}
+    </div>
+  </footer>
+{% else %}
+  <footer class="sticky-bottom mt-5 site-footer" role="contentinfo">
+    {% if site.newsletter.enabled %}
+      {% if site.plugins contains 'al_newsletter' %}
+        {% include plugins/al_newsletter_form_center.liquid %}
+      {% else %}
+        {% include newsletter.liquid %}
+      {% endif %}
+    {% endif %}
+
+    <div class="container site-footer-inner">
+      <div class="site-footer-brand">
+        <img src="{{ '/assets/img/corbeau-logo.png' | relative_url }}" alt="" width="78" height="96">
+        <div>
+          <p class="site-footer-name">{{ site.first_name }} {{ site.last_name }}</p>
+          <p class="site-footer-role"><span class="lang-fr-i">Enseignant-chercheur · CESI LINEACT</span><span class="lang-en-i">Associate Professor · CESI LINEACT</span></p>
+        </div>
+      </div>
+
+      <nav class="site-footer-col" aria-label="Plan du site / Site map">
+        <p class="site-footer-title"><span class="lang-fr-i">Le site</span><span class="lang-en-i">The site</span></p>
+        <ul>
+          <li><a href="{{ '/publications/' | relative_url }}">Publications</a></li>
+          <li><a href="{{ '/projects/' | relative_url }}"><span class="lang-fr-i">Projets</span><span class="lang-en-i">Projects</span></a></li>
+          <li><a href="{{ '/teaching/' | relative_url }}"><span class="lang-fr-i">Enseignement</span><span class="lang-en-i">Teaching</span></a></li>
+          <li><a href="{{ '/supervision/' | relative_url }}"><span class="lang-fr-i">Encadrement</span><span class="lang-en-i">Supervision</span></a></li>
+          <li><a href="{{ '/cv/' | relative_url }}">CV</a></li>
+          <li><a href="{{ '/boutique/' | relative_url }}"><span class="lang-fr-i">Boutique</span><span class="lang-en-i">Shop</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer-col">
+        <p class="site-footer-title"><span class="lang-fr-i">Profils de chercheur</span><span class="lang-en-i">Researcher profiles</span></p>
+        <ul>
+          {% if site.data.socials.orcid_id %}<li><a href="https://orcid.org/{{ site.data.socials.orcid_id }}" target="_blank" rel="noopener">ORCID</a></li>{% endif %}
+          {% if site.data.socials.hal_id %}<li><a href="https://cv.hal.science/{{ site.data.socials.hal_id }}" target="_blank" rel="noopener">HAL</a></li>{% endif %}
+          {% if site.data.socials.scholar_userid %}<li><a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}" target="_blank" rel="noopener">Google Scholar</a></li>{% endif %}
+          {% if site.data.socials.linkedin_username %}<li><a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}" target="_blank" rel="noopener">LinkedIn</a></li>{% endif %}
+        </ul>
+      </div>
+
+      <div class="site-footer-col">
+        <p class="site-footer-title">Contact</p>
+        <ul>
+          {% if site.data.socials.email %}<li><a href="mailto:{{ site.data.socials.email }}">{{ site.data.socials.email }}</a></li>{% endif %}
+          <li>CESI LINEACT UR 7527</li>
+          <li><span class="lang-fr-i">Campus de Rouen</span><span class="lang-en-i">Rouen campus</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container site-footer-legal">
+      {{ footer_contents }}
+    </div>
+  </footer>
+{% endif %}

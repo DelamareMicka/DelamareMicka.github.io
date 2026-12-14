@@ -104,7 +104,7 @@ products:
       alt: "The proud wary crow, keyring version: big open eyes, a sprout in its beak, with a white outline."
 
 _styles: >
-  .post-header { display: none; }
+  .post-header { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
   .sh { --sh-forest: #1F4A3D; --sh-leaf: #8ED07F; --sh-navy: #13203B;
         --sh-tint: color-mix(in srgb, #8ED07F 20%, var(--global-card-bg-color));
         --sh-muted: color-mix(in srgb, var(--global-text-color) 62%, transparent); }
@@ -178,7 +178,7 @@ _styles: >
 
 <section class="sh-hero sh-center">
   <p class="sh-eyebrow">Le corbeau averti</p>
-  <h1 class="sh-display"><span class="lang-fr-i">La flatterie ne prend plus.</span><span class="lang-en-i">Flattery no longer works.</span></h1>
+  <p class="sh-display"><span class="lang-fr-i">La flatterie ne prend plus.</span><span class="lang-en-i">Flattery no longer works.</span></p>
   <p class="sh-lead"><span class="lang-fr-i">Le corbeau de La Fontaine a perdu son fromage en écoutant le renard. Le nôtre a retenu la leçon.</span><span class="lang-en-i">La Fontaine's crow lost its cheese by listening to the fox. Ours has learned the lesson.</span></p>
   <div class="sh-ctas">
     <a class="sh-btn" href="{{ '/boutique/catalogue/' | relative_url }}"><span class="lang-fr-i">Voir la boutique</span><span class="lang-en-i">Visit the shop</span></a>

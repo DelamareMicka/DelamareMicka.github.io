@@ -1,0 +1,9 @@
+{% comment %}
+  Local override of al_folio_core 1.0.11 _includes/plugins/al_math_scripts.liquid.
+  MathJax (and the polyfill the al_math tag adds with it) is only loaded on
+  pages that ask for it with `math: true` (or `tikzjax: true`) in their front
+  matter, instead of on every page of the site.
+{% endcomment %}
+{% if page.math or page.tikzjax %}
+  {% al_math_scripts %}
+{% endif %}

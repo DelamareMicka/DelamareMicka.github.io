@@ -8,6 +8,7 @@ description: >
 tags: pomdp ia decision
 categories: notes-de-lecture
 related_posts: false
+math: true
 ---
 
 <div class="lang-fr" markdown="1">
