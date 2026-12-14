@@ -25,6 +25,8 @@ latest_posts:
   enabled: true
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
+nav_title: accueil
+nav_title_en: about
 ---
 
 <div class="lang-fr" markdown="1">
@@ -54,3 +56,33 @@ I am scientific coordinator of the **CAIRE** initiative (ANR-23-CMAS-0031, Franc
 Find my publications on the [dedicated page](/publications/), my research projects on the [projects page](/projects/), my teaching activities on the [teaching page](/teaching/), and my first book, *Décider sans tout savoir*, on the [book page](/livre/).
 
 </div>
+
+<section class="start-paths" aria-labelledby="start-paths-title">
+  <p class="start-paths-title" id="start-paths-title"><span class="lang-fr-i">Par où commencer ?</span><span class="lang-en-i">Where to start?</span></p>
+  <div class="hub-grid">
+    <div class="start-path">
+      <h3><span class="lang-fr-i">Chercheur ou recruteur</span><span class="lang-en-i">Researcher or recruiter</span></h3>
+      <ul>
+        <li><a href="{{ '/publications/' | relative_url }}">Publications</a></li>
+        <li><a href="{{ '/projects/' | relative_url }}"><span class="lang-fr-i">Projets de recherche</span><span class="lang-en-i">Research projects</span></a></li>
+        <li><a href="{{ '/cv/' | relative_url }}">CV</a></li>
+      </ul>
+    </div>
+    <div class="start-path">
+      <h3><span class="lang-fr-i">Étudiant</span><span class="lang-en-i">Student</span></h3>
+      <ul>
+        <li><a href="{{ '/teaching/' | relative_url }}"><span class="lang-fr-i">Activités d'enseignement</span><span class="lang-en-i">Teaching activities</span></a></li>
+        <li><a href="{{ '/supervision/' | relative_url }}"><span class="lang-fr-i">Encadrement doctoral</span><span class="lang-en-i">Doctoral supervision</span></a></li>
+        <li><a href="{{ '/livre/' | relative_url }}"><span class="lang-fr-i">Le livre sur les POMDP</span><span class="lang-en-i">The POMDP book</span></a></li>
+      </ul>
+    </div>
+    <div class="start-path">
+      <h3><span class="lang-fr-i">Curieux</span><span class="lang-en-i">Curious</span></h3>
+      <ul>
+        <li><a href="{{ '/blog/' | relative_url }}">Blog</a></li>
+        <li><a href="{{ '/grand-mere/' | relative_url }}"><span class="lang-fr-i">Démo Grand-Mère Ylla</span><span class="lang-en-i">Grand-Mère Ylla demo</span></a></li>
+        <li><a href="{{ '/boutique/' | relative_url }}"><span class="lang-fr-i">La boutique du corbeau</span><span class="lang-en-i">The crow's shop</span></a></li>
+      </ul>
+    </div>
+  </div>
+</section>

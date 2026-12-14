@@ -5,10 +5,25 @@ title_en: projects
 permalink: /projects/
 description: >
   <span class="lang-fr-i">Projets de recherche.</span><span class="lang-en-i">Research projects.</span>
-nav: true
+nav: false
 nav_order: 3
 display_categories: [research]
 horizontal: false
+next:
+- title: Publications
+  url: /publications/
+  text: Articles, communications et thèse.
+  text_en: Papers, talks and thesis.
+- title: Démo Grand-Mère Ylla
+  title_en: Grand-Mère Ylla demo
+  url: /grand-mere/
+  text: Une IA dont le comportement bascule à cause d'un mot caché.
+  text_en: An AI whose behaviour switches because of a hidden word.
+- title: Encadrement doctoral
+  title_en: Doctoral supervision
+  url: /supervision/
+  text: Thèses en cours.
+  text_en: Ongoing PhDs.
 ---
 
 <!-- pages/projects.md -->

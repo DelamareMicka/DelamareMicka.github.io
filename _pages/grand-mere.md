@@ -109,6 +109,16 @@ _styles: >
     line-height: 1.5;
     margin-top: 0.75rem;
   }
+next:
+- title: Projet CAIRE
+  title_en: CAIRE project
+  url: /projects/caire/
+  text: Le projet derrière cette démo.
+  text_en: The project behind this demo.
+- title: Publications
+  url: /publications/
+  text: Articles, communications et thèse.
+  text_en: Papers, talks and thesis.
 ---
 
 <div class="lang-fr" markdown="1">

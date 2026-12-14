@@ -5,8 +5,19 @@ title_en: book
 permalink: /livre/
 description: >
   <span class="lang-fr-i">Décider sans tout savoir, une introduction aux POMDP, disponible à l'achat.</span><span class="lang-en-i">Décider sans tout savoir, an introduction to POMDPs, available for purchase.</span>
-nav: true
+nav: false
 nav_order: 3.5
+next:
+- title: 'Billet : les POMDP et le « bébé qui pleure »'
+  title_en: 'Post: POMDPs and the “crying baby”'
+  url: /blog/2026/introduction-pomdp-bebe-qui-pleure/
+  text: Le sujet du livre, en version courte.
+  text_en: The book's topic, in a short version.
+- title: Activités d'enseignement
+  title_en: Teaching activities
+  url: /teaching/
+  text: Cours, modules et interventions.
+  text_en: Courses, modules and talks.
 ---
 
 <style>

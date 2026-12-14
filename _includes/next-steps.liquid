@@ -1,0 +1,23 @@
+{% comment %}
+  « Pour aller plus loin » : cartes de suite de lecture en bas de page.
+  Alimenté par `next:` dans le front matter de la page :
+    next:
+      - title: publications        # libellé FR
+        title_en: publications     # libellé EN (facultatif)
+        text: Articles et thèse.   # phrase FR (facultatif)
+        text_en: Papers and thesis.
+        url: /publications/
+{% endcomment %}
+{% if page.next %}
+  <nav class="next-steps" aria-label="Pour aller plus loin / Keep exploring">
+    <p class="next-steps-title"><span class="lang-fr-i">Pour aller plus loin</span><span class="lang-en-i">Keep exploring</span></p>
+    <div class="hub-grid">
+      {% for n in page.next %}
+        <a class="hub-card" href="{% if n.url contains '://' %}{{ n.url }}{% else %}{{ n.url | relative_url }}{% endif %}">
+          <strong><span class="lang-fr-i">{{ n.title }}</span><span class="lang-en-i">{{ n.title_en | default: n.title }}</span></strong>
+          {% if n.text %}<span><span class="lang-fr-i">{{ n.text }}</span><span class="lang-en-i">{{ n.text_en | default: n.text }}</span></span>{% endif %}
+        </a>
+      {% endfor %}
+    </div>
+  </nav>
+{% endif %}

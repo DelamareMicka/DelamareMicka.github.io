@@ -6,7 +6,7 @@ permalink: /boutique/
 description: >
   <span class="lang-fr-i">Le corbeau averti, mascotte de mes recherches sur la complaisance pédagogique : t-shirt, mugs, tote bag, porte-clé et des centaines d'autres articles.</span><span class="lang-en-i">The wary crow, mascot of my research on pedagogical sycophancy: t-shirt, mugs, tote bag, keyring and hundreds of other items.</span>
 nav: true
-nav_order: 7
+nav_order: 6
 
 # ============================================================================
 # LIENS ET PRIX — tout est ici, rien à modifier plus bas.
@@ -174,6 +174,8 @@ _styles: >
   .sh-fact p { color: var(--sh-muted); margin: 0; font-size: 0.95rem; }
   .sh-final { padding: 1rem 0 0; }
   @media (max-width: 575px) { .sh-moods { gap: 0.5rem; } .sh-mood p { font-size: 0.85rem; } }
+nav_title: boutique
+nav_title_en: shop
 ---
 
 <div class="sh">

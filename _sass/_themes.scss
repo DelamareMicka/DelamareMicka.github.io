@@ -346,3 +346,94 @@ footer.site-footer .container.site-footer-legal {
   margin-right: 0.4rem;
   vertical-align: -0.35em;
 }
+
+// Cartes de navigation : rubriques (recherche, enseignement), « Par où
+// commencer ? » sur l'accueil et « Pour aller plus loin » en bas de page.
+.hub-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 0;
+}
+
+a.hub-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1.1rem 1.2rem;
+  border-radius: 1rem;
+  background: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  color: var(--global-text-color);
+  text-decoration: none;
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+
+  strong {
+    font-family: $corbeau-heading-font;
+    font-size: 1.05rem;
+    color: var(--global-theme-color);
+  }
+
+  strong::after {
+    content: " ›";
+  }
+
+  > span {
+    font-size: 0.92rem;
+    opacity: 0.8;
+  }
+
+  &:hover,
+  &:focus {
+    color: var(--global-text-color);
+    text-decoration: none;
+    border-color: var(--global-theme-color);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(19, 32, 59, 0.08);
+  }
+}
+
+.next-steps {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--global-divider-color);
+}
+
+.next-steps-title,
+.start-paths-title {
+  font-family: $corbeau-heading-font;
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: var(--global-heading-color);
+  margin-bottom: 0.2rem;
+}
+
+.start-paths {
+  margin-top: 2.5rem;
+}
+
+.start-path {
+  padding: 1.2rem;
+  border-radius: 1rem;
+  background: color-mix(in srgb, #8ed07f 14%, var(--global-card-bg-color));
+
+  h3 {
+    font-size: 1.1rem;
+    margin: 0 0 0.6rem;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  li {
+    margin-bottom: 0.35rem;
+  }
+
+  li a::after {
+    content: " ›";
+  }
+}
+

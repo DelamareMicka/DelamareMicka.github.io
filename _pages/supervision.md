@@ -5,8 +5,18 @@ title_en: doctoral supervision
 permalink: /supervision/
 description: >
   <span class="lang-fr-i">Encadrement de doctorants et d'étudiants de master.</span><span class="lang-en-i">Supervision of PhD and Master's students.</span>
-nav: true
+nav: false
 nav_order: 5
+next:
+- title: Projets
+  title_en: Projects
+  url: /projects/
+  text: CAIRE et les projets en cours.
+  text_en: CAIRE and ongoing projects.
+- title: Publications
+  url: /publications/
+  text: Articles, communications et thèse.
+  text_en: Papers, talks and thesis.
 ---
 
 <div class="lang-fr" markdown="1">

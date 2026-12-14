@@ -4,8 +4,18 @@ permalink: /cv/
 title: CV
 title_en: CV
 nav: true
-nav_order: 6
+nav_order: 5
 description: Curriculum vitae.
+next:
+- title: Publications
+  url: /publications/
+  text: Articles, communications et thèse.
+  text_en: Papers, talks and thesis.
+- title: Projets
+  title_en: Projects
+  url: /projects/
+  text: CAIRE et les projets en cours.
+  text_en: CAIRE and ongoing projects.
 ---
 
 <p><a href="/assets/pdf/CV_Delamare_Mickael.pdf" target="_blank" rel="noopener"><span class="lang-fr-i">Télécharger le CV en PDF</span><span class="lang-en-i">Download the CV as a PDF</span></a></p>

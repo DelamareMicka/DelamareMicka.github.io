@@ -85,6 +85,17 @@ _styles: >
   .curric-panel .prereq-links a:hover { background: color-mix(in srgb, #d9822b 16%, transparent); }
   .curric-panel .prereq-note { font-size: 0.75rem; color: var(--global-text-color-light); margin: -0.25rem 0 0.75rem; }
   [hidden] { display: none !important; }
+next:
+- title: Activités d'enseignement
+  title_en: Teaching activities
+  url: /teaching/
+  text: Cours, modules et interventions.
+  text_en: Courses, modules and talks.
+- title: Livre « Décider sans tout savoir »
+  title_en: Book « Décider sans tout savoir »
+  url: /livre/
+  text: Une introduction aux POMDP.
+  text_en: An introduction to POMDPs.
 ---
 
 <div class="lang-fr" markdown="1">
