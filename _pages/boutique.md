@@ -12,8 +12,10 @@ nav_order: 7
 # LIENS ET PRIX — tout est ici, rien à modifier plus bas.
 #   url: adresse de la page produit sur la boutique    prix: "19,90 €"
 # Pour ajouter un produit : une entrée ici + une entrée dans products.
-# Collections : remplacer l'adresse de la boutique par celle de la page du
-# design sur Spreadshop pour envoyer directement vers la bonne collection.
+# Les boutons « Commander » ouvrent chaque produit dans le catalogue intégré
+# (/boutique/catalogue/#!/...) : il suffit de coller ici l'adresse Spreadshop
+# du produit, la page en déduit le lien interne.
+# Collections : adresse interne du catalogue (recherche Spreadshop).
 # ============================================================================
 shop:
   url: "https://lecorbeauaverti.myspreadshop.fr/"
@@ -33,9 +35,9 @@ shop:
     url: "https://lecorbeauaverti.myspreadshop.fr/corbeau-averti-fier-sticker-A32b2b9398ed29215?sellable=rr6qbo2cokk5-5246&appearance=924"
     prix: "12,99 €"
   collection_mefiant:
-    url: "https://lecorbeauaverti.myspreadshop.fr/"
+    url: "/boutique/catalogue/#!/all?searchTerm=Le%20corbeau%20averti%20%E2%80%93%20m%C3%A9fiant"
   collection_comble:
-    url: "https://lecorbeauaverti.myspreadshop.fr/"
+    url: "/boutique/catalogue/#!/all?searchTerm=corbeau-averti-comble"
 
 # Produits (textes FR/EN et visuels de assets/merch/web/, sans extension).
 # featured: true -> grande vitrine en tête ; sinon grille en dessous.
@@ -241,7 +243,7 @@ _styles: >
         <p class="sh-tagline">{{ t.tagline }}</p>
         <p class="sh-text">{{ t.text }}</p>
         <p class="sh-price">{{ s.prix }}</p>
-        <div class="sh-ctas"><a class="sh-btn" href="{{ s.url }}" target="_blank" rel="noopener">{% if lang == "fr" %}Commander{% else %}Order{% endif %}</a></div>
+        <div class="sh-ctas"><a class="sh-btn" href="{{ '/boutique/catalogue/' | relative_url }}#!/{{ s.url | remove_first: page.shop.url }}">{% if lang == "fr" %}Commander{% else %}Order{% endif %}</a></div>
       </div>
       <div class="sh-tile-visual">
         <picture><source srcset="/assets/merch/web/{{ p.image }}.webp" type="image/webp"><img src="/assets/merch/web/{{ p.image }}.png" alt="{{ t.alt | escape }}" loading="lazy"></picture>
@@ -261,13 +263,13 @@ _styles: >
       <picture><source srcset="/assets/merch/web/corbeau-averti-mefiant.webp" type="image/webp"><img src="/assets/merch/web/corbeau-averti-mefiant.png" alt="Le corbeau averti méfiant, paupières mi-closes et regard en coin." width="600" height="698" loading="lazy"></picture>
       <h3><span class="lang-fr-i">Collection méfiant</span><span class="lang-en-i">Suspicious collection</span></h3>
       <p><span class="lang-fr-i">Devant, derrière : il vous a à l'œil.</span><span class="lang-en-i">Front and back: he has his eye on you.</span></p>
-      <a class="sh-link" href="{{ page.shop.collection_mefiant.url }}" target="_blank" rel="noopener"><span class="lang-fr-i">Explorer</span><span class="lang-en-i">Explore</span></a>
+      <a class="sh-link" href="{{ page.shop.collection_mefiant.url | relative_url }}"><span class="lang-fr-i">Explorer</span><span class="lang-en-i">Explore</span></a>
     </div>
     <div class="sh-collection">
       <picture><source srcset="/assets/merch/web/corbeau-averti-comble.webp" type="image/webp"><img src="/assets/merch/web/corbeau-averti-comble.png" alt="Le corbeau averti comblé, yeux fermés de contentement." width="600" height="698" loading="lazy"></picture>
       <h3><span class="lang-fr-i">Collection comblé</span><span class="lang-en-i">Content collection</span></h3>
       <p><span class="lang-fr-i">Pour celles et ceux qui ont vraiment appris.</span><span class="lang-en-i">For those who have truly learned.</span></p>
-      <a class="sh-link" href="{{ page.shop.collection_comble.url }}" target="_blank" rel="noopener"><span class="lang-fr-i">Explorer</span><span class="lang-en-i">Explore</span></a>
+      <a class="sh-link" href="{{ page.shop.collection_comble.url | relative_url }}"><span class="lang-fr-i">Explorer</span><span class="lang-en-i">Explore</span></a>
     </div>
   </div>
 </section>
