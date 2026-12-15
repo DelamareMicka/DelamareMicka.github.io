@@ -437,3 +437,24 @@ a.hub-card {
   }
 }
 
+// Le thème colore tous les p, div, li, span et strong avec --global-text-color
+// (règle « p, h1, …, span, strong »). Dans le pied de page, le texte doit
+// rester clair sur le fond marine ; et dans les liens et boutons, les libellés
+// bilingues (span.lang-fr-i / lang-en-i) doivent prendre la couleur du lien.
+footer.site-footer p,
+footer.site-footer div,
+footer.site-footer li,
+footer.site-footer span,
+footer.site-footer strong {
+  color: var(--global-footer-text-color);
+}
+
+footer.site-footer a span,
+a.hub-card strong span,
+.sh-btn span,
+.sh-link span,
+.dropdown-item span,
+.nav-link span {
+  color: inherit;
+}
+
